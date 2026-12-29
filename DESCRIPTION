@@ -23,7 +23,11 @@ Imports:
     coda,
     graphics,
     stats,
-    TCGAbiolinks,
+    BiocFileCache,
+    httr2,
+    jsonlite,
+    tools,
+    utils,
     BiocParallel
 Suggests: 
     testthat (>= 3.0.0), BiocStyle, knitr, rmarkdown
